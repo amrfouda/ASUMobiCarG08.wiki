@@ -4,9 +4,7 @@ Here, we will be documenting many things about our project.
 
 Stage 1: https://www.youtube.com/watch?v=o0qd8xq-lyg&feature=youtu.be
 
-The car direction schematic:  
-https://imgur.com/a/PHpCL
+The car direction schematic:  https://imgur.com/a/PHpCL
 
-Avoiding obstcales schematic:
-https://imgur.com/a/3eiLR
+Avoiding obstcales schematic:https://imgur.com/a/3eiLR
 
