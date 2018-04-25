@@ -8,3 +8,4 @@ The car direction schematic:  https://imgur.com/a/PHpCL
 
 Avoiding obstcales schematic:https://imgur.com/a/3eiLR
 
+Stage 2 https://www.youtube.com/watch?v=t7H5clQ6GGM
